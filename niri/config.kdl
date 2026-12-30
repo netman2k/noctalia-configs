@@ -44,6 +44,8 @@ input {
         // pinch-sensitivity 1.0
         // scroll-method "two-finger"
         // disabled-on-external-mouse
+        scroll-factor 0.2
+        // scroll-factor vertical=0.3 horizontal=1.0
     }
 
     mouse {
