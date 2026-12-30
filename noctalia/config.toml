@@ -2,14 +2,37 @@
 center = [ "date", "clock", "bar" ]
 start = [ "launcher", "workspaces", "ambient-sounds" ]
 
+[calendar]
+enabled = true
+
+    [calendar.account.daehyung]
+    type = "google"
+
 [control_center]
 width=800
 
-[control_center.calendar]
-show_week_numbers = true
+    [control_center.calendar]
+    show_week_numbers = true
 
 [location]
 auto_locate = true
+
+[shell]
+font_family = "Liberation Sans"
+
+    [shell.screenshot]
+    confirm_region = true
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Tomorrow"
+mode = "dark"
+pure_black_dark = true
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "niri" ]
+
 
 [plugins]
 enabled = [
