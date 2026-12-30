@@ -1,0 +1,66 @@
+[bar.default]
+center = [ "date", "clock", "bar" ]
+start = [ "launcher", "workspaces", "ambient-sounds" ]
+
+[control_center]
+width=800
+
+[control_center.calendar]
+show_week_numbers = true
+
+[location]
+auto_locate = true
+
+[plugins]
+enabled = [
+    "reaperhound/ambient-sounds",
+    "kenn/keybind-cheatsheet",
+    "noctalia/bongocat",
+    "noctalia/screen_recorder",
+    "alexander/screen-toolkit",
+    "noctalia/translator",
+    "noctalia/world_clock"
+]
+
+[dock]
+enabled = true
+launcher_position = "start"
+pinned = [ "dev.noctalia.luciole", "google-chrome", "com.mitchellh.ghostty" ]
+reserve_space = false
+smart_auto_hide = true
+
+[widget.ambient-sounds]
+type = "reaperhound/ambient-sounds:ambient-sounds"
+
+[widget.bar]
+type = "noctalia/world_clock:bar"
+
+[widget.brightness]
+enabled = false
+
+[widget.clock]
+format = "{:%H:%M}"
+timezone = "Europe/Dublin"
+tooltip_format = "{:%A, %B %d, %Y}"
+vertical_format = """{:%H
+%M}"""
+
+[widget.clock-12h]
+format = "{:%-I:%M %p}"
+type = "clock"
+
+[widget.clock-seconds]
+format = "{:%H:%M:%S}"
+type = "clock"
+vertical_format = """{:%H
+%M
+%S}"""
+
+[widget.control-center]
+enabled = false
+
+[widget.media]
+max_length = 400
+scale = 1.1500000000000001
+show_progress = true
+title_scroll = "while_playing"
